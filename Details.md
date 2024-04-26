@@ -1,6 +1,9 @@
 # Item 1: Wiki Documentation on GitHub
 
 ITEM1.A Team (10 points) - list first and last name of all team members (as they appear in Canvas). Under each team member's name discuss their contribution.
+* **Misa Amador Gonzalez**
+* **Ivan Williams**
+* **Hasibullah Ayoubi**
 
 ITEM1.B: Updated Design Document (10 points):- updated Design Document -updated as necessary to show any changes since approval. Specifically highlight those changes.
 
