@@ -56,7 +56,6 @@ NOTE: System level testing is demonstrated in ITEM 7.B
 
 # ITEM 7: Presentation
 * ITEM 7.A Class Presentation (25 points) :Your group will be called to present your work live
-* ITEM 7.B YouTube Presentation(25 points): YouTube video presentation of the application working with Audio narration discussing how the system runs and if there were any changes from design document or if there are any run-time issues.
-
+* ITEM 7.B [YouTube Presentation](https://www.youtube.com/playlist?list=PLs4tAWqBB3NlzW_kJXsw6bOqZAeB3DC0v)
 # ITEM 8: Peer Evaluation 
 * Peer evaluation of other groups performed. You will be assigned 3 groups to review. You earn up to 15 points per review depending on how complete and accurate your review is this will be evaluated by INSTRUCTOR.
