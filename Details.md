@@ -2,8 +2,12 @@
 
 ITEM1.A Team (10 points) - list first and last name of all team members (as they appear in Canvas). Under each team member's name discuss their contribution.
 * **Misa Amador Gonzalez**
+
+Misa significantly enhanced our mobile application by developing an integrated event management system and a comprehensive calendar feature. He crafted the Event class to encapsulate event details such as title, time, and description, facilitating the management of event data across the app. His development of the NewEvent activity allowed users to create, save, and share detailed events, including optional file attachments, with these events being stored in Firebase Firestore within user-specific collections. He implemented functionalities for proper date and time formatting and file upload capabilities to Firestore. Additionally, MESA developed a “calendar” interface where users can view and manage their events and fetch event details based on selected dates. He also enabled event sharing via email within the app, allowing users to send invites by duplicating event details into a recipient’s event collection based on their email address.
 * **Ivan Williams**
 * **Hasibullah Ayoubi**
+
+Hasibullah was responsible for developing functionalities for our mobile application, focusing on user authentication and account management. He implemented the user registration process, enabling new users to create accounts securely using Firebase authentication. Additionally, he developed the login functionality, allowing users to access their accounts by validating their credentials. Furthermore, Hasibullah enhanced the application's security features by integrating a password reset functionality, which assists users in recovering access to their accounts if they forget their passwords. 
 
 ITEM1.B: Updated Design Document (10 points):- updated Design Document -updated as necessary to show any changes since approval. Specifically highlight those changes.
 
