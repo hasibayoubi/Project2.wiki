@@ -12,7 +12,7 @@ Ivan was responsible for developing the functionalities of our mobile applicatio
 
 Hasibullah was responsible for developing functionalities for our mobile application, focusing on user authentication and account management. He implemented the user registration process, enabling new users to create accounts securely using Firebase authentication. Additionally, he developed the login functionality, allowing users to access their accounts by validating their credentials. Furthermore, Hasibullah enhanced the application's security features by integrating a password reset functionality, which assists users in recovering access to their accounts if they forget their passwords. 
 
-ITEM1.B: Updated Design Document (10 points):- updated Design Document -updated as necessary to show any changes since approval. Specifically highlight those changes.
+**ITEM1.B:** Updated Design Document (10 points):- updated Design Document -updated as necessary to show any changes since approval. Specifically highlight those changes.
 
 ITEM 1.C: Completion Discussion (10 points): discuss the state of completion or if there were changes from the approved design document, show the final Scrum/Kanban board (GitHub Project w/Issues + Milestones-for dates) which gives when and who did what tasks
 
