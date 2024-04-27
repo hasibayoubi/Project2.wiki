@@ -20,6 +20,16 @@ ITEM 1.G: System Level Testing:
 * ITEM 1.G.1 App Testing (15 points): Work Instance 1-X: Show screenshots of using the application COMPLETELY.
 * ITEM 1.G.2 Database Testing (30 points) Shows the results of the database before and after changes from the Work Instance 1-X (from ITEM 1.F.1) that alter the database. It is required to do database as discussed in class (Firestore).
 
+<img width="1222" alt="5 useres database" src="https://github.com/hasibayoubi/Project2/assets/82474817/f570acf9-8b2e-400d-98b7-5a5b3644b0d8">
+
+![Grow](https://github.com/hasibayoubi/Project2/assets/82474817/cff62ec3-cced-411b-8283-502c7f9591ba)
+
+<img width="1220" alt="6 users database" src="https://github.com/hasibayoubi/Project2/assets/82474817/3db8058c-5c40-4dda-a0f4-acdeaf138c9f">
+
+<img width="1440" alt="firebase authentication" src="https://github.com/hasibayoubi/Project2/assets/82474817/9ba86d6e-c73f-4129-b6b0-2b56f0e4208f">
+
+
+
 # ITEM 2: Code Documentation & commenting of code
 * JavaDoc comments: before each class, before each class variable, before each method
 "In-code" comments: within each method to describe what is going on inside the methods
