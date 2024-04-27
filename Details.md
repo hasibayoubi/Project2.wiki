@@ -1,6 +1,6 @@
 # Item 1: Wiki Documentation on GitHub
 
-ITEM1.A Team (10 points) - list first and last name of all team members (as they appear in Canvas). Under each team member's name discuss their contribution.
+**ITEM1.A Team** 
 * **Misa Amador Gonzalez**
 
 Misa significantly enhanced our mobile application by developing an integrated event management system and a comprehensive calendar feature. He crafted the Event class to encapsulate event details such as title, time, and description, facilitating the management of event data across the app. His development of the NewEvent activity allowed users to create, save, and share detailed events, including optional file attachments, with these events being stored in Firebase Firestore within user-specific collections. He implemented functionalities for proper date and time formatting and file upload capabilities to Firestore. Additionally, MESA developed a “calendar” interface where users can view and manage their events and fetch event details based on selected dates. He also enabled event sharing via email within the app, allowing users to send invites by duplicating event details into a recipient’s event collection based on their email address.
