@@ -42,7 +42,7 @@ In the development of the Handy App, we successfully implemented a range of feat
 
 **ITEM 1.G:** System Level Testing:
 
-*** ITEM 1.G.1** App Testing: Work Instance 1-X: Show screenshots of using the application COMPLETELY.
+* ITEM 1.G.1 App Testing: Work Instance 1-X: Show screenshots of using the application COMPLETELY.
 
 
 <img src="https://github.com/hasibayoubi/Project2/assets/82474817/3434ff6b-adb1-4246-aa00-ff368367cd25" width="400" height="790">
@@ -63,7 +63,7 @@ In the development of the Handy App, we successfully implemented a range of feat
 
 
 
-*** ITEM 1.G.2** Database Testing: Shows the results of the database before and after changes from the Work Instance 1-X (from ITEM 1.F.1) that alter the database. It is required to do a database, as discussed in class (Firestore).
+* ITEM 1.G.2 Database Testing: Shows the results of the database before and after changes from the Work Instance 1-X (from ITEM 1.F.1) that alter the database. It is required to do a database, as discussed in class (Firestore).
 
 <img width="1222" alt="5 useres database" src="https://github.com/hasibayoubi/Project2/assets/82474817/f570acf9-8b2e-400d-98b7-5a5b3644b0d8">
 
