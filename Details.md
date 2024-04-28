@@ -77,17 +77,17 @@ In the development of the Handy App, we successfully implemented a range of feat
 * JavaDoc comments: before each class, before each class variable, before each method
 "In-code" comments: within each method to describe what is going on inside the methods
 
-# ITEM 3:** JUnit Testing Code: Will be provided in GitHub Repository
+# ITEM 3: JUnit Testing Code: Will be provided in GitHub Repository
 
 
-# ITEM 4:** Code Styling: Google Style Code has been written for this project.
+# ITEM 4: Code Styling: Google Style Code has been written for this project.
 
-# ITEM 5:** Collaboration 
+# ITEM 5: Collaboration 
 [Scrum Meeting and Code Review](https://www.youtube.com/watch?v=BulyhKTnb8w&list=PLs4tAWqBB3NlzW_kJXsw6bOqZAeB3DC0v&index=1&t=127s)
 
 # ITEM 6: Functionality: The application is fully functional except for My Events which does not show a listView of all added events.
 
-# ITEM 7:** Presentation
+# ITEM 7: Presentation
 * ITEM 7.A Class Presentation: This presentation will be done in class. 
 * ITEM 7.B [YouTube Presentation](https://youtu.be/9CUytleMuWo)
 
