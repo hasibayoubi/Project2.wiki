@@ -12,12 +12,29 @@ Ivan was responsible for developing the functionalities of our mobile applicatio
 
 Hasibullah was responsible for developing functionalities for our mobile application, focusing on user authentication and account management. He implemented the user registration process, enabling new users to create accounts securely using Firebase authentication. Additionally, he developed the login functionality, allowing users to access their accounts by validating their credentials. Furthermore, Hasibullah enhanced the application's security features by integrating a password reset functionality, which assists users in recovering access to their accounts if they forget their passwords. 
 
-**ITEM1.B:** Updated Design Document 
-[Updated Design Document.docx](https://github.com/hasibayoubi/Project2/files/15140410/Updated.Design.Document.docx)
+**ITEM1.B:** [Updated Design Document](https://github.com/hasibayoubi/Project2/files/15140410/Updated.Design.Document.docx)
 
+**Key Highlights:** 
+
+The initial design document outlined several components for the homepage, including:
+
+* Navigation
+* Search function
+* Template creation
+* Events template
+* Access to a calendar
+* Event logging
+* Event logs
+
+However, the current implementation has omitted the Navigation and Search components. Additionally, we've renamed and revised the main components as follows:
+
+* "Make a new template" is now "New Event"
+* "Events template" has been changed to "My Events"
+* We've retained "Access Calendar" and added "Account Info"
+
+The original design also featured capabilities for sharing events and location tracking. These functionalities are not included in the current version. Furthermore, the ability to share events with others, as depicted in the original mockups, has not been implemented.
 
 **ITEM 1.C:** Completion Discussion 
-
 
 In the development of the Handy App, we successfully implemented a range of features designed to enhance event management and productivity for our users. Such as creating account, logging into account, reset forgotten password, adding a new event, showing events inside the calendar, account info and edit account info. Showing a list of my events in a separate interface is almost complete and is added to the Handy hompage but does not show the list of added events. Due to constraints encountered during the project, we have streamlined our focus and excluded the creation of adaptable templates for various event types, along with the functionalities of metadata usage, location tracking, and event sharing. These features were initially aimed at providing a more personalized and efficient scheduling experience. Our team has adjusted the project scope to prioritize the core functionalities that support effective event logging and scheduling, which remain central to the Handy App's value proposition.
 
