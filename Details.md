@@ -25,8 +25,7 @@ In the development of the Handy App, we successfully implemented a range of feat
 
 
 **ITEM 1.D:** CODE Design, UML Class Hierarchy Diagram: 
-
-![IMG_5081](https://github.com/hasibayoubi/Project2/assets/82474817/35baf4f6-6177-4f80-8a9d-0bf7f69536a8)
+<img src="https://github.com/hasibayoubi/Project2/assets/82474817/35baf4f6-6177-4f80-8a9d-0bf7f69536a8" width="1434" height="900">
 
  
 **ITEM 1.E:** JUnit Test Cases: JUnit test cases are still being added and will be posted here soon.
@@ -45,28 +44,30 @@ In the development of the Handy App, we successfully implemented a range of feat
 
 *** ITEM 1.G.1** App Testing: Work Instance 1-X: Show screenshots of using the application COMPLETELY.
 
-![Register](https://github.com/hasibayoubi/Project2/assets/82474817/3434ff6b-adb1-4246-aa00-ff368367cd25)
 
-![Login](https://github.com/hasibayoubi/Project2/assets/82474817/dc419c95-743b-4b3e-97a7-42d3475ac4f2)
+<img src="https://github.com/hasibayoubi/Project2/assets/82474817/3434ff6b-adb1-4246-aa00-ff368367cd25" width="400" height="790">
 
-![Forgot Password](https://github.com/hasibayoubi/Project2/assets/82474817/268b2ce7-522f-46d1-9e16-b8b451539fe4)
+<img src="https://github.com/hasibayoubi/Project2/assets/82474817/dc419c95-743b-4b3e-97a7-42d3475ac4f2" width="400" height="790">
 
-![HomeScreen](https://github.com/hasibayoubi/Project2/assets/82474817/907fb15c-c6b7-41ce-8bd0-1c891f3565b4)
+<img src="https://github.com/hasibayoubi/Project2/assets/82474817/268b2ce7-522f-46d1-9e16-b8b451539fe4" width="400" height="790">
 
-![New Event](https://github.com/hasibayoubi/Project2/assets/82474817/ba9cca9b-6055-4ffc-b787-d2b78ed30ecb)
+<img src="https://github.com/hasibayoubi/Project2/assets/82474817/7c7decce-75aa-4783-840b-f20bd031a29b" width="400" height="790">
 
-![Calendar View](https://github.com/hasibayoubi/Project2/assets/82474817/5e410818-c0fa-474a-aa08-60f01d38d0ec)
+<img src="https://github.com/hasibayoubi/Project2/assets/82474817/ba9cca9b-6055-4ffc-b787-d2b78ed30ecb" width="400" height="790">
 
-![Account Info](https://github.com/hasibayoubi/Project2/assets/82474817/4d440d75-3674-4ff0-90d1-6adf8fa7cb11)
+<img src="https://github.com/hasibayoubi/Project2/assets/82474817/5e410818-c0fa-474a-aa08-60f01d38d0ec" width="400" height="790">
 
-![Edit Account Info](https://github.com/hasibayoubi/Project2/assets/82474817/4aa8369f-6e6d-48c8-8c62-efe957be882d)
+<img src="https://github.com/hasibayoubi/Project2/assets/82474817/4d440d75-3674-4ff0-90d1-6adf8fa7cb11" width="400" height="790">
+
+<img src="https://github.com/hasibayoubi/Project2/assets/82474817/4aa8369f-6e6d-48c8-8c62-efe957be882d" width="400" height="790">
+
 
 
 *** ITEM 1.G.2** Database Testing: Shows the results of the database before and after changes from the Work Instance 1-X (from ITEM 1.F.1) that alter the database. It is required to do a database, as discussed in class (Firestore).
 
 <img width="1222" alt="5 useres database" src="https://github.com/hasibayoubi/Project2/assets/82474817/f570acf9-8b2e-400d-98b7-5a5b3644b0d8">
 
-![Grow](https://github.com/hasibayoubi/Project2/assets/82474817/14d7344b-e11d-4ba1-aa2a-7399027e8d1a)
+<img src="https://github.com/hasibayoubi/Project2/assets/82474817/14d7344b-e11d-4ba1-aa2a-7399027e8d1a" width="400" height="790">
 
 <img width="1220" alt="6 users database" src="https://github.com/hasibayoubi/Project2/assets/82474817/3db8058c-5c40-4dda-a0f4-acdeaf138c9f">
 
