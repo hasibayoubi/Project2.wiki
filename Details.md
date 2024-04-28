@@ -24,7 +24,7 @@ In the development of the Handy App, we successfully implemented a range of feat
 <img width="1434" alt="Screenshot 2024-04-27 at 6 08 46 PM" src="https://github.com/hasibayoubi/Project2/assets/82474817/8f6152db-ff0f-4c63-bd74-699597a6ebdd">
 
 
-ITEM 1.D: CODE Design, UML Class Hierarchy Diagram: 
+**ITEM 1.D:** CODE Design, UML Class Hierarchy Diagram: 
 
 ![IMG_5081](https://github.com/hasibayoubi/Project2/assets/82474817/35baf4f6-6177-4f80-8a9d-0bf7f69536a8)
 
