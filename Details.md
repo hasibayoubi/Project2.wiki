@@ -29,47 +29,66 @@ In the development of the Handy App, we successfully implemented a range of feat
 ![IMG_5081](https://github.com/hasibayoubi/Project2/assets/82474817/35baf4f6-6177-4f80-8a9d-0bf7f69536a8)
 
  
-ITEM 1.E: JUnit Test Cases (20 points): show the results of running each JUnit Test Case and if errors discuss them. You should have JUnit test cases for each class in Java with the exception of any GUI/Interface class.
+**ITEM 1.E:** JUnit Test Cases: JUnit test cases are still being added and will be posted here soon.
 
-ITEM 1.F: Issues Tracking Screen Shots + Presence on GitHub (20 points): using GitHub Project for your responsitory with Issues+Milestones(dates) create a Scrum/Kanban board and show screenshots of this board as it changes over time ---show towards the beginning of the project, the middle and the end.
+**ITEM 1.F:** Issues Tracking Screen Shots + Presence on GitHub: using GitHub Project for your responsitory with Issues+Milestones(dates) create a Scrum/Kanban board and show screenshots of this board as it changes over time ---show towards the beginning of the project, the middle and the end.
 
-ITEM 1.G: System Level Testing:
+<img width="1434" alt="GitHub 3" src="https://github.com/hasibayoubi/Project2/assets/82474817/92a9f668-0583-4804-9d1f-78185ea67482">
 
-* ITEM 1.G.1 App Testing (15 points): Work Instance 1-X: Show screenshots of using the application COMPLETELY.
-* ITEM 1.G.2 Database Testing (30 points) Shows the results of the database before and after changes from the Work Instance 1-X (from ITEM 1.F.1) that alter the database. It is required to do database as discussed in class (Firestore).
+<img width="1440" alt="Github 2" src="https://github.com/hasibayoubi/Project2/assets/82474817/47f58626-f181-46e9-b19a-fefda5b38543">
+
+<img width="1440" alt="Github1" src="https://github.com/hasibayoubi/Project2/assets/82474817/7fa4d523-3d18-44ae-a8ac-c2a27647a42b">
+
+
+
+**ITEM 1.G:** System Level Testing:
+
+*** ITEM 1.G.1** App Testing: Work Instance 1-X: Show screenshots of using the application COMPLETELY.
+
+![Register](https://github.com/hasibayoubi/Project2/assets/82474817/3434ff6b-adb1-4246-aa00-ff368367cd25)
+
+![Login](https://github.com/hasibayoubi/Project2/assets/82474817/dc419c95-743b-4b3e-97a7-42d3475ac4f2)
+
+![Forgot Password](https://github.com/hasibayoubi/Project2/assets/82474817/268b2ce7-522f-46d1-9e16-b8b451539fe4)
+
+![HomeScreen](https://github.com/hasibayoubi/Project2/assets/82474817/907fb15c-c6b7-41ce-8bd0-1c891f3565b4)
+
+![New Event](https://github.com/hasibayoubi/Project2/assets/82474817/ba9cca9b-6055-4ffc-b787-d2b78ed30ecb)
+
+![Calendar View](https://github.com/hasibayoubi/Project2/assets/82474817/5e410818-c0fa-474a-aa08-60f01d38d0ec)
+
+![Account Info](https://github.com/hasibayoubi/Project2/assets/82474817/4d440d75-3674-4ff0-90d1-6adf8fa7cb11)
+
+![Edit Account Info](https://github.com/hasibayoubi/Project2/assets/82474817/4aa8369f-6e6d-48c8-8c62-efe957be882d)
+
+
+*** ITEM 1.G.2** Database Testing: Shows the results of the database before and after changes from the Work Instance 1-X (from ITEM 1.F.1) that alter the database. It is required to do a database, as discussed in class (Firestore).
 
 <img width="1222" alt="5 useres database" src="https://github.com/hasibayoubi/Project2/assets/82474817/f570acf9-8b2e-400d-98b7-5a5b3644b0d8">
 
-
 ![Grow](https://github.com/hasibayoubi/Project2/assets/82474817/14d7344b-e11d-4ba1-aa2a-7399027e8d1a)
-
-
 
 <img width="1220" alt="6 users database" src="https://github.com/hasibayoubi/Project2/assets/82474817/3db8058c-5c40-4dda-a0f4-acdeaf138c9f">
 
 <img width="1440" alt="firebase authentication" src="https://github.com/hasibayoubi/Project2/assets/82474817/9ba86d6e-c73f-4129-b6b0-2b56f0e4208f">
 
 
-
 # ITEM 2: Code Documentation & commenting of code
 * JavaDoc comments: before each class, before each class variable, before each method
 "In-code" comments: within each method to describe what is going on inside the methods
 
-# ITEM 3: JUnit Testing Code
-* Unit testing code for EVERY class in your project except for GUI classes. Testing should be as rigorous as the class allows. Points evaluations per class = 40 points/#classes in your project. See ITEM1.C for how to provide the required documentation.
-NOTE: System level testing is demonstrated in ITEM 7.B
+**# ITEM 3:** JUnit Testing Code: Will be provided in GitHub Repository
 
-# ITEM 4: Code Styling 
-* Follow Code Styling guidelines stipulated in class and in Google Styling guide for Java
 
-# ITEM 5: Collaboration 
-* Create a YouTube video showing a Scrum/Agile focused team meeting --where everyone does a standup and ALSO there is a code review session. Turn in URL here.
+**# ITEM 4:** Code Styling: Google Style Code has been written for this project.
 
-# ITEM 6: Functionality 
-* Points for completion of design + the application is currently fully functioning. Partial credit for lack of completion or run-time issues.
+**# ITEM 5:** Collaboration 
+[Scrum Meeting and Code Review](https://www.youtube.com/watch?v=BulyhKTnb8w&list=PLs4tAWqBB3NlzW_kJXsw6bOqZAeB3DC0v&index=1&t=127s)
 
-# ITEM 7: Presentation
-* ITEM 7.A Class Presentation (25 points) :Your group will be called to present your work live
+# ITEM 6: Functionality: The application is fully functional except for My Events which does not show a listView of all added events.
+
+**# ITEM 7:** Presentation
+* ITEM 7.A Class Presentation: This presentation will be done in class. 
 * ITEM 7.B [YouTube Presentation](https://www.youtube.com/playlist?list=PLs4tAWqBB3NlzW_kJXsw6bOqZAeB3DC0v)
-# ITEM 8: Peer Evaluation 
-* Peer evaluation of other groups performed. You will be assigned 3 groups to review. You earn up to 15 points per review depending on how complete and accurate your review is this will be evaluated by INSTRUCTOR.
+
+# ITEM 8: Peer Evaluation: The evaluation will be completed on Canvas.
