@@ -16,9 +16,18 @@ Hasibullah was responsible for developing functionalities for our mobile applica
 [Updated Design Document.docx](https://github.com/hasibayoubi/Project2/files/15140410/Updated.Design.Document.docx)
 
 
-ITEM 1.C: Completion Discussion (10 points): discuss the state of completion or if there were changes from the approved design document, show the final Scrum/Kanban board (GitHub Project w/Issues + Milestones-for dates) which gives when and who did what tasks
+**ITEM 1.C:** Completion Discussion 
 
-ITEM 1.D: CODE Design: UML Class Hierarchy Diagram (20 points): showing Hierarchy and Cardinality and Object Associations for this project.
+
+In the development of the Handy App, we successfully implemented a range of features designed to enhance event management and productivity for our users. Such as creating account, logging into account, reset forgotten password, adding a new event, showing events inside the calendar, account info and edit account info. Showing a list of my events in a separate interface is almost complete and is added to the Handy hompage but does not show the list of added events. Due to constraints encountered during the project, we have streamlined our focus and excluded the creation of adaptable templates for various event types, along with the functionalities of metadata usage, location tracking, and event sharing. These features were initially aimed at providing a more personalized and efficient scheduling experience. Our team has adjusted the project scope to prioritize the core functionalities that support effective event logging and scheduling, which remain central to the Handy App's value proposition.
+
+<img width="1434" alt="Screenshot 2024-04-27 at 6 08 46 PM" src="https://github.com/hasibayoubi/Project2/assets/82474817/8f6152db-ff0f-4c63-bd74-699597a6ebdd">
+
+
+ITEM 1.D: CODE Design, UML Class Hierarchy Diagram: 
+
+![IMG_5081](https://github.com/hasibayoubi/Project2/assets/82474817/35baf4f6-6177-4f80-8a9d-0bf7f69536a8)
+
  
 ITEM 1.E: JUnit Test Cases (20 points): show the results of running each JUnit Test Case and if errors discuss them. You should have JUnit test cases for each class in Java with the exception of any GUI/Interface class.
 
