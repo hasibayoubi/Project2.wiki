@@ -89,6 +89,6 @@ In the development of the Handy App, we successfully implemented a range of feat
 
 # ITEM 7:** Presentation
 * ITEM 7.A Class Presentation: This presentation will be done in class. 
-* ITEM 7.B [YouTube Presentation](https://www.youtube.com/playlist?list=PLs4tAWqBB3NlzW_kJXsw6bOqZAeB3DC0v)
+* ITEM 7.B [YouTube Presentation](https://youtu.be/9CUytleMuWo)
 
 # ITEM 8: Peer Evaluation: The evaluation will be completed on Canvas.
