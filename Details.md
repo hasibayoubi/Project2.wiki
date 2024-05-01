@@ -74,10 +74,11 @@ In the development of the Handy App, we successfully implemented a range of feat
 
 <img src="https://github.com/hasibayoubi/Project2/assets/82474817/5e410818-c0fa-474a-aa08-60f01d38d0ec" width="400" height="790">
 
+<img src="https://github.com/hasibayoubi/Project2/assets/82474817/f373ef5c-38f3-4268-bd12-2de5ff95e793" width="400" height="790">
+
 <img src="https://github.com/hasibayoubi/Project2/assets/82474817/4d440d75-3674-4ff0-90d1-6adf8fa7cb11" width="400" height="790">
 
 <img src="https://github.com/hasibayoubi/Project2/assets/82474817/4aa8369f-6e6d-48c8-8c62-efe957be882d" width="400" height="790">
-
 
 
 * ITEM 1.G.2 Database Testing: Shows the results of the database before and after changes from the Work Instance 1-X (from ITEM 1.F.1) that alter the database. It is required to do a database, as discussed in class (Firestore).
@@ -85,6 +86,8 @@ In the development of the Handy App, we successfully implemented a range of feat
 <img width="1222" alt="5 useres database" src="https://github.com/hasibayoubi/Project2/assets/82474817/f570acf9-8b2e-400d-98b7-5a5b3644b0d8">
 
 <img src="https://github.com/hasibayoubi/Project2/assets/82474817/14d7344b-e11d-4ba1-aa2a-7399027e8d1a" width="400" height="790">
+![MyEvents](https://github.com/hasibayoubi/Project2/assets/82474817/2d21d3f0-1128-4585-9987-49220ac1a550)
+
 
 <img width="1220" alt="6 users database" src="https://github.com/hasibayoubi/Project2/assets/82474817/3db8058c-5c40-4dda-a0f4-acdeaf138c9f">
 
