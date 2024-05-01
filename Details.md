@@ -36,7 +36,7 @@ The original design also featured capabilities for sharing events and location t
 
 **ITEM 1.C:** Completion Discussion 
 
-In the development of the Handy App, we successfully implemented a range of features designed to enhance event management and productivity for our users. Such as creating account, logging into account, reset forgotten password, adding a new event, showing events inside the calendar, account info and edit account info. Showing a list of my events in a separate interface is almost complete and is added to the Handy hompage but does not show the list of added events. Due to constraints encountered during the project, we have streamlined our focus and excluded the creation of adaptable templates for various event types, along with the functionalities of metadata usage, location tracking, and event sharing. These features were initially aimed at providing a more personalized and efficient scheduling experience. Our team has adjusted the project scope to prioritize the core functionalities that support effective event logging and scheduling, which remain central to the Handy App's value proposition.
+In the development of the Handy App, we successfully implemented a range of features designed to enhance event management and productivity for our users. Such as creating account, logging into account, reset forgotten password, adding a new event, showing events inside the calendar, account info and edit account info. Showing a list of my events in a separate interface is also complete and is added to the Handy homepage. Due to constraints encountered during the project, we have streamlined our focus and excluded the creation of adaptable templates for various event types, along with the functionalities of metadata usage, location tracking, and event sharing. These features were initially aimed at providing a more personalized and efficient scheduling experience. Our team has adjusted the project scope to prioritize the core functionalities that support effective event logging and scheduling, which remain central to the Handy App's value proposition.
 
 <img width="1434" alt="Screenshot 2024-04-27 at 6 08 46 PM" src="https://github.com/hasibayoubi/Project2/assets/82474817/8f6152db-ff0f-4c63-bd74-699597a6ebdd">
 
@@ -108,7 +108,7 @@ Google Style Code has been written for this project.
 
 # ITEM 6: Functionality 
 
-The application is fully functional except for My Events, which does not show a list of all added events.
+The application is fully functional. MY EVENTS section, which was not working at the time of submission, is now working and shows a list of all added events.
 
 # ITEM 7: Presentation
 * ITEM 7.A Class Presentation: This presentation will be done in class. 
