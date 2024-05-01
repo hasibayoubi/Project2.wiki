@@ -86,8 +86,6 @@ In the development of the Handy App, we successfully implemented a range of feat
 <img width="1222" alt="5 useres database" src="https://github.com/hasibayoubi/Project2/assets/82474817/f570acf9-8b2e-400d-98b7-5a5b3644b0d8">
 
 <img src="https://github.com/hasibayoubi/Project2/assets/82474817/14d7344b-e11d-4ba1-aa2a-7399027e8d1a" width="400" height="790">
-![MyEvents](https://github.com/hasibayoubi/Project2/assets/82474817/2d21d3f0-1128-4585-9987-49220ac1a550)
-
 
 <img width="1220" alt="6 users database" src="https://github.com/hasibayoubi/Project2/assets/82474817/3db8058c-5c40-4dda-a0f4-acdeaf138c9f">
 
