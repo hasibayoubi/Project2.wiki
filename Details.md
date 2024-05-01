@@ -119,6 +119,6 @@ The application is fully functional. MY EVENTS section, which was not working at
 * ITEM 7.A Class Presentation: This presentation will be done in class. 
 * ITEM 7.B [YouTube Presentation](https://youtu.be/9CUytleMuWo)
 
-# ITEM 8: Peer Evaluation: 
+# ITEM 8: Peer Evaluation 
 
 The evaluation will be completed on Canvas.
