@@ -45,7 +45,12 @@ In the development of the Handy App, we successfully implemented a range of feat
 <img src="https://github.com/hasibayoubi/Project2/assets/82474817/35baf4f6-6177-4f80-8a9d-0bf7f69536a8" width="1434" height="900">
 
  
-**ITEM 1.E:** JUnit Test Cases: JUnit test cases are still being added and will be posted here soon.
+**ITEM 1.E:** JUnit Test Cases: 
+
+<img width="1440" alt="Event Test" src="https://github.com/hasibayoubi/Project2/assets/82474817/b3d7dcea-a6c5-4dc0-9b8d-e8ec80bb99b1">
+
+<img width="1440" alt="Account Test" src="https://github.com/hasibayoubi/Project2/assets/82474817/b9edaebc-51e3-4480-81b9-ecf94db205e3">
+
 
 **ITEM 1.F:** Issues Tracking Screen Shots + Presence on GitHub: using GitHub Project for your responsitory with Issues+Milestones(dates) create a Scrum/Kanban board and show screenshots of this board as it changes over time ---show towards the beginning of the project, the middle and the end.
 
@@ -97,7 +102,7 @@ In the development of the Handy App, we successfully implemented a range of feat
 
 # ITEM 3: JUnit Testing Code: 
 
-Will be provided in the GitHub Repository
+The JUnit testing code is provided in the GitHub Repository.
 
 # ITEM 4: Code Styling 
 
