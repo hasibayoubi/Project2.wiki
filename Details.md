@@ -91,21 +91,21 @@ In the development of the Handy App, we successfully implemented a range of feat
 <img width="1440" alt="firebase authentication" src="https://github.com/hasibayoubi/Project2/assets/82474817/9ba86d6e-c73f-4129-b6b0-2b56f0e4208f">
 
 
-# ITEM 2: Code Documentation & commenting of code
+# ITEM 2: Code Documentation & Commenting of Code
 [JavaDocs](https://hasibayoubi.github.io/Project2/com/example/handymobileapp/package-summary.html)
 
 # ITEM 3: JUnit Testing Code: 
 
-Will be provided in GitHub Repository
+Will be provided in the GitHub Repository
 
-# ITEM 4: Code Styling: 
+# ITEM 4: Code Styling 
 
 Google Style Code has been written for this project.
 
 # ITEM 5: Collaboration 
 [Scrum Meeting and Code Review](https://www.youtube.com/watch?v=BulyhKTnb8w&list=PLs4tAWqBB3NlzW_kJXsw6bOqZAeB3DC0v&index=1&t=127s)
 
-# ITEM 6: Functionality: 
+# ITEM 6: Functionality 
 
 The application is fully functional except for My Events, which does not show a list of all added events.
 
