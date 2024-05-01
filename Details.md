@@ -92,8 +92,7 @@ In the development of the Handy App, we successfully implemented a range of feat
 
 
 # ITEM 2: Code Documentation & commenting of code
-* JavaDoc comments: before each class, before each class variable, before each method
-"In-code" comments: within each method to describe what is going on inside the methods
+[JavaDocs](https://hasibayoubi.github.io/Project2/com/example/handymobileapp/package-summary.html)
 
 # ITEM 3: JUnit Testing Code: 
 
